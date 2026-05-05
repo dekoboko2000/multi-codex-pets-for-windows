@@ -1,0 +1,8 @@
+bin/
+obj/
+dist/
+*.nupkg
+.vs/
+.dotnet/
+*.user
+*.suo
