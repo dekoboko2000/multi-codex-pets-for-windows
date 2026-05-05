@@ -61,3 +61,11 @@ Example manifest:
 ```
 
 The spritesheet must be PNG or WebP and exactly `1536x1872`.
+
+## Privacy
+
+This app has no networking, telemetry, or bundled user data. It only reads local pet packages from your Codex home directory and, when available, local spritesheets from your installed Codex app.
+
+## License
+
+MIT. See `LICENSE`.
